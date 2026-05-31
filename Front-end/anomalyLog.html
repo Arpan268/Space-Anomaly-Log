@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="header">
+        <h1>Deep Space Mission Control Dashboard</h1>
+        <h3>Log the Anomalies</h3>
+    </div>
+
+    <div id="content">
+        <form id="inputarea">
+            <div>
+                <p>Location:</p>
+                <input type="text" placeholder="Location..." id="location">
+            </div>
+            <div>
+                <p>Severity:</p>
+                <input type="text" placeholder="Severity..." id="severity">
+            </div>
+            <div>
+                <p>Description:</p>
+                <textarea type="text" placeholder="Details..." id="details"></textarea>
+            </div>
+            <button id="submit">SUBMIT</button>
+        </form>
+
+        <p id="message"></p>
+        <nav>
+            <a href="index.html"><button class="navigation">Back to Home</button></a>
+            <a href="readAnomalies.html"><button class="navigation">Read previous Anomalies</button></a>
+            <a href="shipData.html"><button class="navigation">Live Telemetry data</button></a>
+        </nav>
+    </div>
+
+    <script src="anomaliesLog.js" type="module"></script>
+</body>
+
+</html>
